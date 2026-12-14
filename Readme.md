@@ -84,12 +84,12 @@ Because the notebook pulls trailing market data relative to the current date and
 Portfolio Value: $100,000 | Expected 1-Day Return: $88.00
 
 1-Day VaR & CVaR Summary (95% Confidence Level):
-Daily Historical VaR at 95th CI:  $2,478.89
-Daily Historical CVaR at 95th CI: $4,159.29
-Daily Parametric VaR at 95th CI:  $2,928.55
-Daily Parametric CVaR at 95th CI: $3,694.88
-Daily Monte Carlo VaR:            $2,992.17
-Daily Monte Carlo CVaR:           $3,769.76
+Historical VaR at 95th CI:   $2,478.89
+Historical CVaR at 95th CI:  $4,159.29
+Parametric VaR at 95th CI:   $2,928.55
+Parametric CVaR at 95th CI:  $3,694.88
+Monte Carlo VaR at 95th CI:  $2,992.17
+Monte Carlo CVaR at 95th CI: $3,769.76
 ```
 
 ## Customization
