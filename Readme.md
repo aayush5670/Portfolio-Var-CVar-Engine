@@ -49,7 +49,7 @@ The execution cell in `VaR Model.ipynb` uses the following default parameters:
 | Lookback Window | `startDate` to `endDate` | `250` calendar days | Trailing window ending at `dt.datetime.now()` |
 | Portfolio Weights | `weights` | Random (normalized to 1) | Generated via `np.random.random` and normalized |
 | Initial Capital | `InitialInvestment` | `$100,000` | Notional portfolio value in USD |
-| Holding Period | `Time` | `1` day | Risk horizon in trading days |
+| Holding Period | `Days` | `1` day | Risk horizon in trading days |
 | Confidence Level | `alpha` | `5` (95% CI) | Lower tail percentile (`5%` tail, `95%` confidence) |
 | Simulation Paths | `mcSims` | `10,000` | Number of Monte Carlo paths simulated |
 
